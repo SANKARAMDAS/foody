@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "394355890616",
+    "project_id": "foody-9e903",
+    "storage_bucket": "foody-9e903.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394355890616:android:08c85388f8df6d783ed74d",
+        "android_client_info": {
+          "package_name": "com.example.foody"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjh-Ylmq4x_Tf85tPjDG8FhnaJO1ToYhI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
